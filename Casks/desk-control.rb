@@ -16,9 +16,10 @@ cask "desk-control" do
 
   app "Desk Control.app"
 
-  uninstall quit: "com.alidoost.deskcontrol"
+  uninstall quit: "com.desk-control.app"
 
   zap trash: [
+    "~/Library/Preferences/com.desk-control.app.plist",
     "~/Library/Preferences/com.alidoost.deskcontrol.plist",
     "~/Library/Preferences/local.deskcontrol.DeskControl.plist",
   ]
