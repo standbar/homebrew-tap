@@ -3,6 +3,7 @@
 Homebrew tap for [Standbar](https://github.com/alidoost/standbar), a macOS menu bar app for Bluetooth standing desks.
 
 ```sh
+brew trust alidoost/tap
 brew install --cask alidoost/tap/standbar
 ```
 
