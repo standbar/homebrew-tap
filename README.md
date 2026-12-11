@@ -1,10 +1,10 @@
-# alidoost/tap
+# standbar/tap
 
-Homebrew tap for [Standbar](https://github.com/alidoost/standbar), a macOS menu bar app for Bluetooth standing desks.
+Homebrew tap for [Standbar](https://github.com/standbar/standbar), a macOS menu bar app for Bluetooth standing desks.
 
 ```sh
-brew trust alidoost/tap
-brew install --cask alidoost/tap/standbar
+brew trust standbar/tap
+brew install --cask standbar/tap/standbar
 ```
 
 To update: `brew upgrade --cask standbar`. To remove the app and its settings: `brew uninstall --zap --cask standbar`.
