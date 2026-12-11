@@ -5,7 +5,7 @@ cask "standbar" do
   url "https://github.com/alidoost/standbar/releases/download/v#{version}/Standbar.dmg"
   name "Standbar"
   desc "Menu bar app for Bluetooth standing desks with standing and walking goals"
-  homepage "https://github.com/alidoost/standbar"
+  homepage "https://standbar.day"
 
   livecheck do
     url :url
@@ -16,9 +16,10 @@ cask "standbar" do
 
   app "Standbar.app"
 
-  uninstall quit: "com.standbar.app"
+  uninstall quit: "day.standbar.app"
 
   zap trash: [
+    "~/Library/Preferences/day.standbar.app.plist",
     "~/Library/Preferences/com.standbar.app.plist",
     "~/Library/Preferences/com.desk-control.app.plist",
     "~/Library/Preferences/com.alidoost.deskcontrol.plist",
