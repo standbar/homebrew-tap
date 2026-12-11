@@ -1,6 +1,6 @@
 cask "standbar" do
-  version "1.2.1"
-  sha256 "683b691bd18e45d0ef7fdbb0e902b7752df4d0e45c91783a3af7d28485d9c8c5"
+  version "1.2.2"
+  sha256 "0d5c681f34613d93ec4ad91b7dbc41d27106e7f5f71fac1b4353eede04a8d1cf"
 
   url "https://github.com/standbar/standbar/releases/download/v#{version}/Standbar.dmg"
   name "Standbar"
