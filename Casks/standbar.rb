@@ -1,6 +1,6 @@
 cask "standbar" do
-  version "1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "1.1"
+  sha256 "d0a701f7ed9b4b0651e208f1860110c3f1ac77475a8039a9f0158a5cb2ef624b"
 
   url "https://github.com/alidoost/standbar/releases/download/v#{version}/Standbar.dmg"
   name "Standbar"
