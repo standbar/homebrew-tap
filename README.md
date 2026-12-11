@@ -1,9 +1,11 @@
 # alidoost/tap
 
-Homebrew tap for [Desk Control](https://github.com/alidoost/desk-control), a macOS menu bar app for Bluetooth standing desks.
+Homebrew tap for [Standbar](https://github.com/alidoost/standbar), a macOS menu bar app for Bluetooth standing desks.
 
 ```sh
-brew install --cask alidoost/tap/desk-control
+brew install --cask alidoost/tap/standbar
 ```
 
-To update: `brew upgrade --cask desk-control`. To remove the app and its settings: `brew uninstall --zap --cask desk-control`.
+To update: `brew upgrade --cask standbar`. To remove the app and its settings: `brew uninstall --zap --cask standbar`.
+
+Standbar was called "Desk Control" before version 1.1. The old cask name `desk-control` is renamed to `standbar` automatically.
